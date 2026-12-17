@@ -1,0 +1,592 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.jaini-regular {
+  font-family: "Jaini", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.rasa-regular {
+    font-family: "rasa", system-ui;
+    font-weight: 400;;
+    font-style: normal;
+}
+
+.quantico-regular {
+  font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.quantico-bold {
+  font-family: "Quantico", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.quantico-regular-italic {
+  font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.quantico-bold-italic {
+  font-family: "Quantico", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+
+.google-sans-flex- {
+  font-family: "Google Sans Flex", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "ROND" 0;
+}
+
+.abhaya-libre-extrabold {
+  font-family: "Abhaya Libre", serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.b1 a, .b2 a, .b3 a {
+    display: inline-block;
+    width: fit-content;
+    text-decoration: none;
+    color: inherit;
+}
+
+.b1 a:hover, .b2 a:hover, .b3 a:hover {
+    opacity: 0.7;
+}
+
+#page1, #page2, #page3, #page4 {
+    width: 100%;
+    height: 100vh;
+}
+
+#page1 {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom, #000000, #270000);
+}
+
+#page2 {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to right, #000000 0%, #270000 50%, #000000 100%
+    );
+}
+
+#page3 {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom, #730000, #280000);
+}
+
+#page4 {
+    width: 100%;
+    height: 100vh;
+    background:
+        linear-gradient(#350001, #350001) padding-box,
+        linear-gradient(to bottom, #ffffff, #e9a0a0) border-box;
+    border: 15px solid transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.selctbox{
+    width: 100%;
+    height: 73px;
+    background-color: white
+}
+
+#page1 .Bigjiyong {
+    position: absolute;
+    top: 1%;
+    width: 55%;
+}
+
+#page1 h1 {
+    color: white;
+    font-size: 130px;
+    position: relative;
+    top: -14%;
+    left: 66%;
+    letter-spacing: 15px;
+    font-family:jaini;
+}
+
+#page1 h2 {
+    color: white;
+    font-size: 82px;
+    position: relative;
+    top: -12%;
+    left: 65%;
+    letter-spacing: 15px;
+    font-family:jaini;
+}
+
+#page1 .s1 {
+    color: white;
+    font-size: 47px;
+    position: relative;
+    top: -5%;
+    left: 66%;
+    font-family:rasa;
+}
+
+#page1 .s2 {
+    color: white;
+    font-size: 47px;
+    position: relative;
+    top: 2%;
+    left: 66%;
+    font-family:rasa;
+}
+
+#page1 .s3 {
+    color: white;
+    font-size: 47px;
+    position: relative;
+    top: 8%;
+    left: 66%;
+    font-family:rasa;
+}
+
+#page1 .b1 {
+    color: black;
+    font-size: 47px;
+    position: relative;
+    top: -8%;
+    left: 15%;
+    font-family: quantico;
+    z-index: 2;
+}
+
+#page1 .b2 {
+    color: black;
+    font-size: 47px;
+    position: relative;
+    top: -15%;
+    left: 45%;
+    font-family: quantico;
+    z-index: 2;
+}
+
+#page1 .b3 {
+    color: black;
+    font-size: 47px;
+    position: relative;
+    top: -22%;
+    left: 76%;
+    font-family: quantico;
+    z-index: 2;
+}
+
+#page2 .subjiyong1 {
+    position: relative;
+    top: 23%;
+    left: -5%;
+    z-index: 1;
+}
+
+#page2 .subjiyong2 {
+    position: relative;
+    top: 10%;
+    left: -30%;
+    z-index: 2;
+}
+
+#page2 .mainjiyong {
+    position: relative;
+    top: 17%;
+    left: 10%;
+    z-index: 3;
+}
+
+#page2 .whiteline1 {
+    background-color: white;
+    width: 2px;
+    height: 1820px;
+    top: -48%;
+    position: relative;
+    left: 50%;
+}
+
+#page2 .sing {
+    font-family: "google sans flex";
+}
+
+.album {
+    transition: scale 0.4s ease, rotate 0.4s ease;
+}
+
+.album:hover {
+    scale: 1.15;
+    animation: album-spin 3s linear infinite;
+}
+
+@keyframes album-spin {
+    from {
+        rotate: 0deg;
+    }
+
+    to {
+        rotate: 360deg;
+    }
+}
+
+#page2 .Heartbreaker {
+    position: absolute;
+    width: 10%;
+    top: 105%;
+    left: 55%;
+}
+
+#page2 .OneoftheKing {
+    position: absolute;
+    width: 10%;
+    top: 105%;
+    left: 70%;
+}
+
+#page2 .KOUPDETA {
+    position: absolute;
+    width: 10%;
+    top: 105%;
+    left: 85%;
+}
+
+#page2 .Kwonjiyong {
+    position: absolute;
+    width: 10%;
+    top: 136%;
+    left: 55%;
+}
+
+#page2 .POWER {
+    position: absolute;
+    width: 10%;
+    top: 136%;
+    left: 70%;
+}
+
+#page2 .HOMESWEETHOME {
+    position: absolute;
+    width: 10%;
+    top: 136%;
+    left: 85%;
+}
+
+#page2 .Ubermensch {
+    position: absolute;
+    width: 10%;
+    top: 166%;
+    left: 70%;
+}
+
+#page2 .s4 {
+    position: absolute;
+    top: 127%;
+    color: white;
+    font-size: 200%;
+    left: 55%;
+}
+
+#page2 .s5 {
+    position: absolute;
+    top: 127%;
+    color: white;
+    font-size: 200%;
+    left: 69%;
+}
+
+#page2 .s6 {
+    position: absolute;
+    top: 127%;
+    color: white;
+    font-size: 200%;
+    left: 85%;
+}
+
+#page2 .s7 {
+    position: absolute;
+    top: 159%;
+    color: white;
+    font-size: 200%;
+    left: 55%;
+}
+
+#page2 .s8 {
+    position: absolute;
+    top: 159%;
+    color: white;
+    font-size: 200%;
+    left: 72%;
+}
+
+#page2 .s9 {
+    position: absolute;
+    top: 159%;
+    color: white;
+    font-size: 200%;
+    left: 82%;
+}
+
+#page2 .s10 {
+    position: absolute;
+    top: 188%;
+    color: white;
+    font-size: 200%;
+    left: 70%;
+}
+
+#page3 .s11 {
+    position: absolute;
+    font-family: "Google Sans Flex";
+    color: white;
+    font-size: 350%;
+    top: 204%;
+    left: 40.1%;
+}
+
+#page3 .modeljiyong {
+    position: absolute;
+    width: 30%;
+    top: 216%;
+    left: 10%;
+}
+
+.fjy img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.fjy img:hover {
+    transform: scale(1.1);
+    z-index: 999;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+#page3 .fjy1 {
+    position: absolute;
+    top: 218%;
+    left: 55%;
+    
+}
+
+#page3 .fjy2 {
+    position: absolute;
+    top: 240%;
+    left: 64%;
+}
+
+#page3 .fjy3 {
+    position: absolute;
+    top: 240%;
+    left: 80%;
+}
+
+#page3 .fjy4 {
+    position: absolute;
+    top: 210%;
+    left: 71%;
+}
+
+#page3 .fjy5 {
+    position: absolute;
+    top: 257%;
+    left: 71%;
+}
+
+#page3 .fjy6 {
+    position: absolute;
+    top: 260%;
+    left: 55%;
+}
+
+#page4 .AWARDS {
+    font-family: "Abhaya Libre", serif;
+    font-size: 600%;
+    top: 310%;
+    left: 40%;
+    color: white;
+    position: absolute;
+}
+
+.award-board {
+    width: 650px;
+    border: 2px solid #ff2929;
+    background-color: white;
+    color: black;
+    text-align: center;
+    font-family: Arial, sans-serif;
+
+    transform: scale(1.2);
+    margin-top: 100px;
+}
+
+
+.award-header {
+    background-color: #a51b0e;
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    padding: 18px;
+    border-bottom: 1px solid white;
+}
+
+
+.info-row {
+    display: flex;
+    height: 27px;
+    border-bottom: 1px solid white;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.info-label {
+    width: 30%;
+    background-color: #a51b0e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 1px solid white;
+}
+
+.info-content {
+    width: 70%;
+    background-color: #fff0df;
+    color: #8b0000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.award-grade {
+    background-color: #a51b0e;
+    color: white;
+    height: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+.mma-title {
+    height: 55px;
+    background-color: #00ef52;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-weight: bold;
+    border-bottom: 3px solid #00ef52;
+}
+
+
+.mma-content {
+    display: flex;
+    background-color: white;
+    min-height: 65px;
+    align-items: center;
+}
+
+.mma-content > div {
+    flex: 1;
+    text-align: center;
+    padding: 8px;
+    font-size: 11px;
+    line-height: 20px;
+}
+
+.mma-content > div + div {
+    border-left: 1px solid #aaa;
+}
+
+
+.mama-title {
+    background-color: black;
+    color: white;
+    height: 65px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-top: 5px solid #00ef52;
+}
+
+.mama-title h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin: 0;
+}
+
+.mama-title p {
+    font-size: 11px;
+    margin: 0;
+}
+
+
+.category-title {
+    height: 33px;
+    background-color: black;
+    color: white;
+    border-top: 1px solid #888;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.mama-content {
+    display: flex;
+    background-color: white;
+    min-height: 65px;
+    align-items: center;
+}
+
+.mama-content > div {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    line-height: 22px;
+}
+
+.mama-content > div + div {
+    border-left: 1px solid #aaa;
+}
+
+html, body {
+    width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+}
