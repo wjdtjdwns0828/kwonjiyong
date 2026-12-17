@@ -112,14 +112,14 @@ html {
 }
 
 .selctbox{
-    width: 100%;
+    width: 1910px;
     height: 73px;
     background-color: white
 }
 
 #page1 .Bigjiyong {
     position: absolute;
-    top: 1%;
+    top: 5.5%;
     width: 55%;
 }
 
@@ -224,8 +224,8 @@ html {
 #page2 .whiteline1 {
     background-color: white;
     width: 2px;
-    height: 1820px;
-    top: -48%;
+    height: 1900px;
+    top: -45.5%;
     position: relative;
     left: 50%;
 }
@@ -425,7 +425,7 @@ html {
 #page4 .AWARDS {
     font-family: "Abhaya Libre", serif;
     font-size: 600%;
-    top: 310%;
+    top: 305%;
     left: 40%;
     color: white;
     position: absolute;
@@ -485,7 +485,7 @@ html {
 .award-grade {
     background-color: #a51b0e;
     color: white;
-    height: 26px;
+    height: 42px;
     display: flex;
     justify-content: center;
     align-items: center;
